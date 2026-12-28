@@ -1,3 +1,5 @@
+// Scratch Implementation of Binary Search Tree in C
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -92,10 +94,9 @@ int main() {
         int op;
         printf("====Binary Search Tree====\n");
         printf("1. Insert\n");
-        printf("2. Delete\n");
-        printf("3. Display\n");
-        printf("4. Search\n");
-        printf("5. Exit\n");
+        printf("2. Display\n");
+        printf("3. Search\n");
+        printf("4. Exit\n");
         printf("\n>> ");
         scanf("%d", &op);
         switch(op) {
@@ -103,16 +104,16 @@ int main() {
                 node n = create();
                 root = insert(root, n);
                 break;
-            case 3: display();
+            case 2: display();
                     break;
             
-            case 4: {
+            case 3: {
                 int key;
                 printf("find val? >> ");
                 scanf("%d", &key);
                 search(root, key);
             }
-            case 5: return 0;
+            case 4: return 0;
         }
     }
 }
